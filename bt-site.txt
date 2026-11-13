@@ -1374,3 +1374,9 @@ opentracker2.lain.moscow
 tracker.evergarden.uk
 tracker.sela.st
 tracker.transfur.org
+announce.augrains.com
+discover.curiousfacts.blog
+hidden.torrentonline.cc
+tracker.alt.cx
+tracker.augrains.com
+tracker.run.place
