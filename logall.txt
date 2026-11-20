@@ -1,194 +1,194 @@
-2026-11-13 04:08:47,292 - INFO - 脚本开始运行
-2026-11-13 04:08:47,292 - INFO - 解析得到 42 个 tracker URLs
-2026-11-13 04:08:47,292 - INFO - 从 bt-site.txt 读取了 1376 个现有条目
-2026-11-13 04:08:47,293 - INFO - 从 bt-ip.txt 读取了 1102 个现有条目
-2026-11-13 04:08:47,293 - INFO - 开始下载: https://api.yaozuopan.top:88/composite?key=bt&auth=3cae9a3a53f1daef137126648a535ab7
-2026-11-13 04:09:09,349 - ERROR - 下载超时: https://api.yaozuopan.top:88/composite?key=bt&auth=3cae9a3a53f1daef137126648a535ab7
-2026-11-13 04:09:09,350 - INFO - 从 https://api.yaozuopan.top:88/composite?key=bt&auth=3cae9a3a53f1daef137126648a535ab7 提取了 0 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:09,350 - INFO - 开始下载: https://www.gbsat.org/bt/tracker.txt
-2026-11-13 04:09:09,573 - INFO - 下载成功: https://www.gbsat.org/bt/tracker.txt (状态码: 200, 类型: text/plain)
-2026-11-13 04:09:09,574 - INFO - 从 https://www.gbsat.org/bt/tracker.txt 提取了 216 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:09,575 - INFO - 开始下载: https://github.com/XIU2/TrackersListCollection/raw/master/all.txt
-2026-11-13 04:09:09,881 - INFO - 下载成功: https://github.com/XIU2/TrackersListCollection/raw/master/all.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:09,881 - INFO - 从 https://github.com/XIU2/TrackersListCollection/raw/master/all.txt 提取了 127 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:09,883 - INFO - 开始下载: https://raw.githubusercontent.com/Tunglies/TrackersList/refs/heads/main/all.txt
-2026-11-13 04:09:10,013 - INFO - 下载成功: https://raw.githubusercontent.com/Tunglies/TrackersList/refs/heads/main/all.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:10,016 - INFO - 从 https://raw.githubusercontent.com/Tunglies/TrackersList/refs/heads/main/all.txt 提取了 1549 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:10,017 - INFO - 开始下载: https://github.com/XIU2/TrackersListCollection/raw/master/all_aria2.txt
-2026-11-13 04:09:10,332 - INFO - 下载成功: https://github.com/XIU2/TrackersListCollection/raw/master/all_aria2.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:10,332 - INFO - 从 https://github.com/XIU2/TrackersListCollection/raw/master/all_aria2.txt 提取了 127 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:10,334 - INFO - 开始下载: https://github.com/XIU2/TrackersListCollection/raw/master/best.txt
-2026-11-13 04:09:10,552 - INFO - 下载成功: https://github.com/XIU2/TrackersListCollection/raw/master/best.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:10,552 - INFO - 从 https://github.com/XIU2/TrackersListCollection/raw/master/best.txt 提取了 72 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:10,553 - INFO - 开始下载: https://github.com/XIU2/TrackersListCollection/raw/master/best_aria2.txt
-2026-11-13 04:09:10,837 - INFO - 下载成功: https://github.com/XIU2/TrackersListCollection/raw/master/best_aria2.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:10,837 - INFO - 从 https://github.com/XIU2/TrackersListCollection/raw/master/best_aria2.txt 提取了 72 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:10,838 - INFO - 开始下载: https://github.com/XIU2/TrackersListCollection/raw/master/blacklist.txt
-2026-11-13 04:09:11,191 - INFO - 下载成功: https://github.com/XIU2/TrackersListCollection/raw/master/blacklist.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:11,191 - INFO - 从 https://github.com/XIU2/TrackersListCollection/raw/master/blacklist.txt 提取了 20 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:11,193 - INFO - 开始下载: https://github.com/XIU2/TrackersListCollection/raw/master/http.txt
-2026-11-13 04:09:11,619 - INFO - 下载成功: https://github.com/XIU2/TrackersListCollection/raw/master/http.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:11,619 - INFO - 从 https://github.com/XIU2/TrackersListCollection/raw/master/http.txt 提取了 50 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:11,621 - INFO - 开始下载: https://github.com/XIU2/TrackersListCollection/raw/master/http_aria2.txt
-2026-11-13 04:09:11,940 - INFO - 下载成功: https://github.com/XIU2/TrackersListCollection/raw/master/http_aria2.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:11,941 - INFO - 从 https://github.com/XIU2/TrackersListCollection/raw/master/http_aria2.txt 提取了 50 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:11,942 - INFO - 开始下载: https://github.com/XIU2/TrackersListCollection/raw/master/nohttp.txt
-2026-11-13 04:09:12,300 - INFO - 下载成功: https://github.com/XIU2/TrackersListCollection/raw/master/nohttp.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:12,301 - INFO - 从 https://github.com/XIU2/TrackersListCollection/raw/master/nohttp.txt 提取了 76 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:12,302 - INFO - 开始下载: https://github.com/XIU2/TrackersListCollection/raw/master/nohttp_aria2.txt
-2026-11-13 04:09:12,675 - INFO - 下载成功: https://github.com/XIU2/TrackersListCollection/raw/master/nohttp_aria2.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:12,675 - INFO - 从 https://github.com/XIU2/TrackersListCollection/raw/master/nohttp_aria2.txt 提取了 76 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:12,677 - INFO - 开始下载: https://github.com/XIU2/TrackersListCollection/raw/master/other.txt
-2026-11-13 04:09:13,012 - INFO - 下载成功: https://github.com/XIU2/TrackersListCollection/raw/master/other.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:13,013 - INFO - 从 https://github.com/XIU2/TrackersListCollection/raw/master/other.txt 提取了 13 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:13,014 - INFO - 开始下载: https://cf.trackerslist.com/all.txt
-2026-11-13 04:09:13,166 - INFO - 下载成功: https://cf.trackerslist.com/all.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:13,166 - INFO - 从 https://cf.trackerslist.com/all.txt 提取了 127 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:13,167 - INFO - 开始下载: https://cf.trackerslist.com/best.txt
-2026-11-13 04:09:13,304 - INFO - 下载成功: https://cf.trackerslist.com/best.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:13,304 - INFO - 从 https://cf.trackerslist.com/best.txt 提取了 72 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:13,305 - INFO - 开始下载: https://cf.trackerslist.com/http.txt
-2026-11-13 04:09:13,430 - INFO - 下载成功: https://cf.trackerslist.com/http.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:13,430 - INFO - 从 https://cf.trackerslist.com/http.txt 提取了 50 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:13,431 - INFO - 开始下载: https://cf.trackerslist.com/nohttp.txt
-2026-11-13 04:09:13,532 - INFO - 下载成功: https://cf.trackerslist.com/nohttp.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:13,533 - INFO - 从 https://cf.trackerslist.com/nohttp.txt 提取了 76 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:13,534 - INFO - 开始下载: https://github.com/ngosang/trackerslist/raw/master/blacklist.txt
-2026-11-13 04:09:13,865 - INFO - 下载成功: https://github.com/ngosang/trackerslist/raw/master/blacklist.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:13,866 - INFO - 从 https://github.com/ngosang/trackerslist/raw/master/blacklist.txt 提取了 391 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:13,867 - INFO - 开始下载: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_best.txt
-2026-11-13 04:09:13,910 - INFO - 下载成功: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_best.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:13,911 - INFO - 从 https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_best.txt 提取了 20 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:13,911 - INFO - 开始下载: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all.txt
-2026-11-13 04:09:13,945 - INFO - 下载成功: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:13,945 - INFO - 从 https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all.txt 提取了 74 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:13,946 - INFO - 开始下载: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_udp.txt
-2026-11-13 04:09:14,046 - INFO - 下载成功: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_udp.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:14,047 - INFO - 从 https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_udp.txt 提取了 47 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:14,047 - INFO - 开始下载: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_http.txt
-2026-11-13 04:09:14,182 - INFO - 下载成功: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_http.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:14,182 - INFO - 从 https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_http.txt 提取了 17 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:14,183 - INFO - 开始下载: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_https.txt
-2026-11-13 04:09:14,310 - INFO - 下载成功: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_https.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:14,310 - INFO - 从 https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_https.txt 提取了 10 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:14,311 - INFO - 开始下载: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_ws.txt
-2026-11-13 04:09:14,420 - INFO - 下载成功: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_ws.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:14,420 - INFO - 从 https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_ws.txt 提取了 4 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:14,421 - INFO - 开始下载: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_best_ip.txt
-2026-11-13 04:09:14,508 - INFO - 下载成功: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_best_ip.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:14,509 - INFO - 从 https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_best_ip.txt 提取了 20 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:14,509 - INFO - 开始下载: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_ip.txt
-2026-11-13 04:09:14,632 - INFO - 下载成功: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_ip.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:14,632 - INFO - 从 https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_ip.txt 提取了 53 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:14,633 - INFO - 开始下载: https://newtrackon.com/api/all
-2026-11-13 04:09:15,273 - INFO - 下载成功: https://newtrackon.com/api/all (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:15,273 - WARNING - URL https://newtrackon.com/api/all 检测到 JSON 类型但解析失败，将尝试文本分割。
-2026-11-13 04:09:15,274 - INFO - 从 https://newtrackon.com/api/all 提取了 267 个唯一有效条目 (JSON尝试: True)
-2026-11-13 04:09:15,275 - INFO - 开始下载: https://raw.githubusercontent.com/Anshuman8/open-trackers-list/master/trackers.txt
-2026-11-13 04:09:15,374 - ERROR - 下载失败: https://raw.githubusercontent.com/Anshuman8/open-trackers-list/master/trackers.txt - 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Anshuman8/open-trackers-list/master/trackers.txt
-2026-11-13 04:09:15,374 - INFO - 从 https://raw.githubusercontent.com/Anshuman8/open-trackers-list/master/trackers.txt 提取了 0 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:15,375 - INFO - 开始下载: https://raw.githubusercontent.com/adysec/tracker/refs/heads/main/trackers_all.txt
-2026-11-13 04:09:15,521 - INFO - 下载成功: https://raw.githubusercontent.com/adysec/tracker/refs/heads/main/trackers_all.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:15,529 - INFO - 从 https://raw.githubusercontent.com/adysec/tracker/refs/heads/main/trackers_all.txt 提取了 3574 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:15,530 - INFO - 开始下载: https://raw.githubusercontent.com/adysec/tracker/refs/heads/main/trackers_best.txt
-2026-11-13 04:09:15,674 - INFO - 下载成功: https://raw.githubusercontent.com/adysec/tracker/refs/heads/main/trackers_best.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:15,675 - INFO - 从 https://raw.githubusercontent.com/adysec/tracker/refs/heads/main/trackers_best.txt 提取了 318 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:15,675 - INFO - 开始下载: https://raw.githubusercontent.com/hezhijie0327/Trackerslist/refs/heads/main/trackerslist_exclude.txt
-2026-11-13 04:09:15,815 - INFO - 下载成功: https://raw.githubusercontent.com/hezhijie0327/Trackerslist/refs/heads/main/trackerslist_exclude.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:15,817 - INFO - 从 https://raw.githubusercontent.com/hezhijie0327/Trackerslist/refs/heads/main/trackerslist_exclude.txt 提取了 545 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:15,817 - INFO - 开始下载: https://raw.githubusercontent.com/hezhijie0327/Trackerslist/refs/heads/main/trackerslist_combine.txt
-2026-11-13 04:09:16,125 - INFO - 下载成功: https://raw.githubusercontent.com/hezhijie0327/Trackerslist/refs/heads/main/trackerslist_combine.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:16,127 - INFO - 从 https://raw.githubusercontent.com/hezhijie0327/Trackerslist/refs/heads/main/trackerslist_combine.txt 提取了 862 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:16,128 - INFO - 开始下载: https://raw.githubusercontent.com/hezhijie0327/Trackerslist/refs/heads/main/trackerslist_tracker.txt
-2026-11-13 04:09:16,264 - INFO - 下载成功: https://raw.githubusercontent.com/hezhijie0327/Trackerslist/refs/heads/main/trackerslist_tracker.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:16,265 - INFO - 从 https://raw.githubusercontent.com/hezhijie0327/Trackerslist/refs/heads/main/trackerslist_tracker.txt 提取了 472 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:16,266 - INFO - 开始下载: https://trackerslist.com/all.txt
-2026-11-13 04:09:16,422 - INFO - 下载成功: https://trackerslist.com/all.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:16,422 - INFO - 从 https://trackerslist.com/all.txt 提取了 127 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:16,423 - INFO - 开始下载: https://raw.githubusercontent.com/DeSireFire/animeTrackerList/master/AT_all.txt
-2026-11-13 04:09:16,588 - INFO - 下载成功: https://raw.githubusercontent.com/DeSireFire/animeTrackerList/master/AT_all.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:16,590 - INFO - 从 https://raw.githubusercontent.com/DeSireFire/animeTrackerList/master/AT_all.txt 提取了 1091 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:16,591 - INFO - 开始下载: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_ip.txt
-2026-11-13 04:09:16,696 - INFO - 下载成功: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_ip.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:16,696 - INFO - 从 https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_ip.txt 提取了 53 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:16,697 - INFO - 开始下载: https://github.com/user-attachments/files/17001768/trackerlist.txt
-2026-11-13 04:09:17,257 - INFO - 下载成功: https://github.com/user-attachments/files/17001768/trackerlist.txt (状态码: 200, 类型: text/plain)
-2026-11-13 04:09:17,270 - INFO - 从 https://github.com/user-attachments/files/17001768/trackerlist.txt 提取了 1510 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:17,272 - INFO - 开始下载: https://github.com/user-attachments/files/17001767/merged_merged_merged_merged_trackers_all_http.txt
-2026-11-13 04:09:17,796 - INFO - 下载成功: https://github.com/user-attachments/files/17001767/merged_merged_merged_merged_trackers_all_http.txt (状态码: 200, 类型: text/plain)
-2026-11-13 04:09:17,801 - INFO - 从 https://github.com/user-attachments/files/17001767/merged_merged_merged_merged_trackers_all_http.txt 提取了 1011 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:17,803 - INFO - 开始下载: https://jsd.cdn.zzko.cn/gh/XIU2/TrackersListCollection/best.txt
-2026-11-13 04:09:18,951 - ERROR - 下载失败: https://jsd.cdn.zzko.cn/gh/XIU2/TrackersListCollection/best.txt - HTTPSConnectionPool(host='jsd.cdn.zzko.cn', port=443): Max retries exceeded with url: /gh/XIU2/TrackersListCollection/best.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1018)')))
-2026-11-13 04:09:18,951 - INFO - 从 https://jsd.cdn.zzko.cn/gh/XIU2/TrackersListCollection/best.txt 提取了 0 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:18,951 - INFO - 开始下载: https://jsd.cdn.zzko.cn/gh/XIU2/TrackersListCollection/all.txt
-2026-11-13 04:09:19,340 - ERROR - 下载失败: https://jsd.cdn.zzko.cn/gh/XIU2/TrackersListCollection/all.txt - HTTPSConnectionPool(host='jsd.cdn.zzko.cn', port=443): Max retries exceeded with url: /gh/XIU2/TrackersListCollection/all.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1018)')))
-2026-11-13 04:09:19,340 - INFO - 从 https://jsd.cdn.zzko.cn/gh/XIU2/TrackersListCollection/all.txt 提取了 0 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:19,340 - INFO - 开始下载: https://jsd.cdn.zzko.cn/gh/XIU2/TrackersListCollection/http.txt
-2026-11-13 04:09:19,684 - ERROR - 下载失败: https://jsd.cdn.zzko.cn/gh/XIU2/TrackersListCollection/http.txt - HTTPSConnectionPool(host='jsd.cdn.zzko.cn', port=443): Max retries exceeded with url: /gh/XIU2/TrackersListCollection/http.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1018)')))
-2026-11-13 04:09:19,684 - INFO - 从 https://jsd.cdn.zzko.cn/gh/XIU2/TrackersListCollection/http.txt 提取了 0 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:19,684 - INFO - 开始下载: https://trackers.run/s/wp_up_hp_hs_v4_v6.txt
-2026-11-13 04:09:20,665 - INFO - 下载成功: https://trackers.run/s/wp_up_hp_hs_v4_v6.txt (状态码: 200, 类型: text/plain; charset=utf-8)
-2026-11-13 04:09:20,666 - INFO - 从 https://trackers.run/s/wp_up_hp_hs_v4_v6.txt 提取了 52 个唯一有效条目 (JSON尝试: False)
-2026-11-13 04:09:20,667 - INFO - 总共收集到 13291 个原始条目，去重后 4245 个唯一原始条目
-2026-11-13 04:09:20,924 - INFO - 检测到并移除隐式端口 '80' from hostname 'torrentsmd.com80'. 使用: 'torrentsmd.com' (来自: http://torrentsmd.com80/announce)
-2026-11-13 04:09:20,960 - WARNING - 清理后的主机名 'opentracker.eeptorrent.i2p' 不符合基本域名结构 (来自: http://opentracker.eeptorrent.i2p:80/a)
-2026-11-13 04:09:20,964 - INFO - 检测到并移除隐式端口 '80' from hostname 'tracker.minglong.org80'. 使用: 'tracker.minglong.org' (来自: http://tracker.minglong.org80/announce)
-2026-11-13 04:09:20,965 - INFO - 检测到并移除隐式端口 '80' from hostname 'www.chouchou.club80'. 使用: 'www.chouchou.club' (来自: http://www.chouchou.club80/announce)
-2026-11-13 04:09:20,965 - INFO - 检测到并移除隐式端口 '00' from hostname 'tracker.dmhy.org00'. 使用: 'tracker.dmhy.org' (来自: http://tracker.dmhy.org00/announce)
-2026-11-13 04:09:20,968 - WARNING - 清理后的主机名 'opentracker.fattydove.i2p' 不符合基本域名结构 (来自: http://opentracker.fattydove.i2p:80/a)
-2026-11-13 04:09:20,969 - WARNING - 清理后的主机名 'tracker.insulaocculta.i2p' 不符合基本域名结构 (来自: http://tracker.insulaocculta.i2p/a)
-2026-11-13 04:09:20,969 - WARNING - 清理后的主机名 'opentracker.r4sas.i2p' 不符合基本域名结构 (来自: http://opentracker.r4sas.i2p:80/a)
-2026-11-13 04:09:20,970 - WARNING - 清理后的主机名 'freetracker.i2p' 不符合基本域名结构 (来自: http://freetracker.i2p:7331/announce)
-2026-11-13 04:09:20,971 - INFO - 检测到并移除隐式端口 '00' from hostname 'bt.ali213.net00'. 使用: 'bt.ali213.net' (来自: http://bt.ali213.net00/announce)
-2026-11-13 04:09:20,973 - INFO - 检测到并移除隐式端口 '80' from hostname 'tracker.renfei.net80'. 使用: 'tracker.renfei.net' (来自: http://tracker.renfei.net80/announce)
-2026-11-13 04:09:20,973 - WARNING - 清理后的主机名 'opentracker.simp.i2p' 不符合基本域名结构 (来自: http://opentracker.simp.i2p:80/a)
-2026-11-13 04:09:20,974 - INFO - 检测到并移除隐式端口 '80' from hostname 'share.camoe.cn80'. 使用: 'share.camoe.cn' (来自: http://share.camoe.cn80/announce)
-2026-11-13 04:09:20,975 - WARNING - 清理后的主机名 '6wbrmd4wodeewdykfw362gmlbeo26njc5zmtuxdvtomehpozzjja.b32.i2p' 不符合基本域名结构 (来自: http://6wbrmd4wodeewdykfw362gmlbeo26njc5zmtuxdvtomehpozzjja.b32.i2p/announce)
-2026-11-13 04:09:20,976 - INFO - 检测到并移除隐式端口 '80' from hostname 'tracker3.ctix.cn80'. 使用: 'tracker3.ctix.cn' (来自: http://tracker3.ctix.cn80/announce)
-2026-11-13 04:09:20,978 - WARNING - 清理后的主机名 'tracker.nyaa2p.i2p' 不符合基本域名结构 (来自: http://tracker.nyaa2p.i2p:80/announce)
-2026-11-13 04:09:20,979 - INFO - 检测到并移除隐式端口 '00' from hostname 'tracker.merded.xyz00'. 使用: 'tracker.merded.xyz' (来自: http://tracker.merded.xyz00/announce)
-2026-11-13 04:09:20,981 - INFO - 检测到并移除隐式端口 '80' from hostname 'www.loushao.net80'. 使用: 'www.loushao.net' (来自: http://www.loushao.net80/announce)
-2026-11-13 04:09:20,982 - INFO - 检测到并移除隐式端口 '80' from hostname 'tracker.ali213.net80'. 使用: 'tracker.ali213.net' (来自: http://tracker.ali213.net80/announce)
-2026-11-13 04:09:20,982 - WARNING - 清理后的主机名 'freetracker.i2p' 不符合基本域名结构 (来自: udp://freetracker.i2p:1337/announce)
-2026-11-13 04:09:20,983 - INFO - 检测到并移除隐式端口 '00' from hostname 'jsb.by00'. 使用: 'jsb.by' (来自: http://jsb.by00/announce)
-2026-11-13 04:09:20,984 - WARNING - 清理后的主机名 'tracker2.postman.i2p' 不符合基本域名结构 (来自: http://tracker2.postman.i2p/announce.php)
-2026-11-13 04:09:20,985 - INFO - 检测到并移除隐式端口 '80' from hostname 'tracker1.itzmx.com80'. 使用: 'tracker1.itzmx.com' (来自: http://tracker1.itzmx.com80/announce)
-2026-11-13 04:09:20,986 - WARNING - 清理后的主机名 'opentracker.skank.i2p' 不符合基本域名结构 (来自: http://opentracker.skank.i2p:80/a)
-2026-11-13 04:09:20,986 - INFO - 检测到并移除隐式端口 '00' from hostname 'laxclax.ddns.net00'. 使用: 'laxclax.ddns.net' (来自: http://laxclax.ddns.net00/announce)
-2026-11-13 04:09:20,988 - WARNING - 清理后的主机名 'qimlze77z7w32lx2ntnwkuqslrzlsqy7774v3urueuarafyqik5a.b32.i2p' 不符合基本域名结构 (来自: http://qimlze77z7w32lx2ntnwkuqslrzlsqy7774v3urueuarafyqik5a.b32.i2p:80/a)
-2026-11-13 04:09:20,989 - WARNING - 清理后的主机名 'opentracker.skank.i2p' 不符合基本域名结构 (来自: udp://opentracker.skank.i2p:6969/a)
-2026-11-13 04:09:20,990 - WARNING - 清理后的主机名 'tracker.nyaa2p.i2p' 不符合基本域名结构 (来自: http://tracker.nyaa2p.i2p/announce)
-2026-11-13 04:09:20,993 - WARNING - 清理后的主机名 'opentracker.dg2.i2p' 不符合基本域名结构 (来自: http://opentracker.dg2.i2p:80/a)
-2026-11-13 04:09:20,993 - WARNING - 清理后的主机名 'sigmatracker.i2p' 不符合基本域名结构 (来自: http://sigmatracker.i2p:80/a)
-2026-11-13 04:09:20,996 - WARNING - 清理后的主机名 'nyaaplus.i2p' 不符合基本域名结构 (来自: http://nyaaplus.i2p:80/announce)
-2026-11-13 04:09:20,998 - WARNING - 清理后的主机名 'btrackrqkjp6kgelov5a3uxisis77ofxqt5nvy5hvvtoybjpmq4q.b32.i2p' 不符合基本域名结构 (来自: http://btrackrqkjp6kgelov5a3uxisis77ofxqt5nvy5hvvtoybjpmq4q.b32.i2p/announce)
-2026-11-13 04:09:20,999 - INFO - 检测到并移除隐式端口 '80' from hostname 'bt.ali213.net80'. 使用: 'bt.ali213.net' (来自: http://bt.ali213.net80/announce)
-2026-11-13 04:09:21,000 - INFO - 检测到并移除隐式端口 '70' from hostname 'tr.cili001.com70'. 使用: 'tr.cili001.com' (来自: http://tr.cili001.com70/announce)
-2026-11-13 04:09:21,001 - INFO - 检测到并移除隐式端口 '00' from hostname 'tracker.ali213.net00'. 使用: 'tracker.ali213.net' (来自: http://tracker.ali213.net00/announce)
-2026-11-13 04:09:21,002 - WARNING - 清理后的主机名 'yet-another-public-tracker.i2p' 不符合基本域名结构 (来自: http://yet-another-public-tracker.i2p/announce)
-2026-11-13 04:09:21,002 - INFO - 检测到并移除隐式端口 '80' from hostname 'montreal.nyap2p.com80'. 使用: 'montreal.nyap2p.com' (来自: http://montreal.nyap2p.com80/announce)
-2026-11-13 04:09:21,003 - INFO - 检测到并移除隐式端口 '80' from hostname 'bt2.54new.com80'. 使用: 'bt2.54new.com' (来自: http://bt2.54new.com80/announce)
-2026-11-13 04:09:21,005 - WARNING - 清理后的主机名 'opentracker.simp.i2p' 不符合基本域名结构 (来自: udp://opentracker.simp.i2p:6969/a)
-2026-11-13 04:09:21,005 - WARNING - 清理后的主机名 '4olv65sj4ifeak26wqiifr3q2vjv5d44x733ncqhtd7cmjwoinpa.b32.i2p' 不符合基本域名结构 (来自: http://4olv65sj4ifeak26wqiifr3q2vjv5d44x733ncqhtd7cmjwoinpa.b32.i2p/announce)
-2026-11-13 04:09:21,007 - WARNING - 清理后的主机名 'nyaaplus.i2p' 不符合基本域名结构 (来自: http://nyaaplus.i2p/announce)
-2026-11-13 04:09:21,008 - INFO - 检测到并移除隐式端口 '00' from hostname 'frp.v2fy.com00'. 使用: 'frp.v2fy.com' (来自: http://frp.v2fy.com00/announce)
-2026-11-13 04:09:21,011 - WARNING - 检测到嵌套协议，尝试提取内部 URL: 'udp://http://www.peckservers.com:9000/announce'
-2026-11-13 04:09:21,012 - INFO - 处理完成 4245 个唯一原始条目
-2026-11-13 04:09:21,012 - INFO - 本次运行提取到 1382 个唯一域名和 1096 个唯一 IP 地址
-2026-11-13 04:09:21,012 - INFO - 发现 6 个新域名
-2026-11-13 04:09:21,012 - INFO - 发现 2 个新 IP 地址
-2026-11-13 04:09:21,012 - INFO - 向 bt-site.txt 增量添加了 6 个条目
-2026-11-13 04:09:21,012 - INFO - 向 bt-ip.txt 增量添加了 2 个条目
-2026-11-13 04:09:21,013 - INFO - 成功覆盖写入 bt-site.json (包含 1382 条目)
-2026-11-13 04:09:21,014 - INFO - 成功覆盖写入 bt-ip.json (包含 1104 条目)
-2026-11-13 04:09:21,014 - INFO - --- 运行总结 ---
-2026-11-13 04:09:21,014 - INFO - --- 运行总结 (2026-11-13 04:09:21) ---
-2026-11-13 04:09:21,014 - INFO - 总耗时: 0:00:33
-2026-11-13 04:09:21,014 - INFO - 处理的 URL 数量: 42
-2026-11-13 04:09:21,014 - INFO - 收集的原始条目数: 13291 (4245 unique)
-2026-11-13 04:09:21,014 - INFO - 提取的唯一域名数 (本次): 6 (总计: 1382)
-2026-11-13 04:09:21,014 - INFO -   新增域名: [tracker.augrains.com, tracker.run.place, tracker.alt.cx, hidden.torrentonline.cc, announce.augrains.com, ...]
-2026-11-13 04:09:21,014 - INFO - 提取的唯一 IP 地址数 (本次): 2 (总计: 1104)
-2026-11-13 04:09:21,014 - INFO -   新增 IP: [85.121.148.217, 177.112.215.133]
-2026-11-13 04:09:21,014 - INFO - -------------------------------------
-2026-11-13 04:09:21,014 - INFO - 脚本运行成功结束
+2026-11-20 04:54:22,342 - INFO - 脚本开始运行
+2026-11-20 04:54:22,343 - INFO - 解析得到 42 个 tracker URLs
+2026-11-20 04:54:22,343 - INFO - 从 bt-site.txt 读取了 1382 个现有条目
+2026-11-20 04:54:22,343 - INFO - 从 bt-ip.txt 读取了 1104 个现有条目
+2026-11-20 04:54:22,343 - INFO - 开始下载: https://api.yaozuopan.top:88/composite?key=bt&auth=3cae9a3a53f1daef137126648a535ab7
+2026-11-20 04:54:42,668 - ERROR - 下载超时: https://api.yaozuopan.top:88/composite?key=bt&auth=3cae9a3a53f1daef137126648a535ab7
+2026-11-20 04:54:42,668 - INFO - 从 https://api.yaozuopan.top:88/composite?key=bt&auth=3cae9a3a53f1daef137126648a535ab7 提取了 0 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:42,668 - INFO - 开始下载: https://www.gbsat.org/bt/tracker.txt
+2026-11-20 04:54:42,931 - INFO - 下载成功: https://www.gbsat.org/bt/tracker.txt (状态码: 200, 类型: text/plain)
+2026-11-20 04:54:42,932 - INFO - 从 https://www.gbsat.org/bt/tracker.txt 提取了 216 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:42,932 - INFO - 开始下载: https://github.com/XIU2/TrackersListCollection/raw/master/all.txt
+2026-11-20 04:54:43,207 - INFO - 下载成功: https://github.com/XIU2/TrackersListCollection/raw/master/all.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:43,208 - INFO - 从 https://github.com/XIU2/TrackersListCollection/raw/master/all.txt 提取了 129 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:43,210 - INFO - 开始下载: https://raw.githubusercontent.com/Tunglies/TrackersList/refs/heads/main/all.txt
+2026-11-20 04:54:43,346 - INFO - 下载成功: https://raw.githubusercontent.com/Tunglies/TrackersList/refs/heads/main/all.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:43,350 - INFO - 从 https://raw.githubusercontent.com/Tunglies/TrackersList/refs/heads/main/all.txt 提取了 1265 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:43,351 - INFO - 开始下载: https://github.com/XIU2/TrackersListCollection/raw/master/all_aria2.txt
+2026-11-20 04:54:43,665 - INFO - 下载成功: https://github.com/XIU2/TrackersListCollection/raw/master/all_aria2.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:43,665 - INFO - 从 https://github.com/XIU2/TrackersListCollection/raw/master/all_aria2.txt 提取了 129 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:43,667 - INFO - 开始下载: https://github.com/XIU2/TrackersListCollection/raw/master/best.txt
+2026-11-20 04:54:43,897 - INFO - 下载成功: https://github.com/XIU2/TrackersListCollection/raw/master/best.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:43,897 - INFO - 从 https://github.com/XIU2/TrackersListCollection/raw/master/best.txt 提取了 73 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:43,899 - INFO - 开始下载: https://github.com/XIU2/TrackersListCollection/raw/master/best_aria2.txt
+2026-11-20 04:54:44,237 - INFO - 下载成功: https://github.com/XIU2/TrackersListCollection/raw/master/best_aria2.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:44,238 - INFO - 从 https://github.com/XIU2/TrackersListCollection/raw/master/best_aria2.txt 提取了 73 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:44,242 - INFO - 开始下载: https://github.com/XIU2/TrackersListCollection/raw/master/blacklist.txt
+2026-11-20 04:54:44,591 - INFO - 下载成功: https://github.com/XIU2/TrackersListCollection/raw/master/blacklist.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:44,591 - INFO - 从 https://github.com/XIU2/TrackersListCollection/raw/master/blacklist.txt 提取了 20 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:44,593 - INFO - 开始下载: https://github.com/XIU2/TrackersListCollection/raw/master/http.txt
+2026-11-20 04:54:44,913 - INFO - 下载成功: https://github.com/XIU2/TrackersListCollection/raw/master/http.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:44,913 - INFO - 从 https://github.com/XIU2/TrackersListCollection/raw/master/http.txt 提取了 51 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:44,915 - INFO - 开始下载: https://github.com/XIU2/TrackersListCollection/raw/master/http_aria2.txt
+2026-11-20 04:54:45,213 - INFO - 下载成功: https://github.com/XIU2/TrackersListCollection/raw/master/http_aria2.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:45,214 - INFO - 从 https://github.com/XIU2/TrackersListCollection/raw/master/http_aria2.txt 提取了 51 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:45,216 - INFO - 开始下载: https://github.com/XIU2/TrackersListCollection/raw/master/nohttp.txt
+2026-11-20 04:54:45,533 - INFO - 下载成功: https://github.com/XIU2/TrackersListCollection/raw/master/nohttp.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:45,533 - INFO - 从 https://github.com/XIU2/TrackersListCollection/raw/master/nohttp.txt 提取了 77 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:45,535 - INFO - 开始下载: https://github.com/XIU2/TrackersListCollection/raw/master/nohttp_aria2.txt
+2026-11-20 04:54:45,840 - INFO - 下载成功: https://github.com/XIU2/TrackersListCollection/raw/master/nohttp_aria2.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:45,840 - INFO - 从 https://github.com/XIU2/TrackersListCollection/raw/master/nohttp_aria2.txt 提取了 77 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:45,842 - INFO - 开始下载: https://github.com/XIU2/TrackersListCollection/raw/master/other.txt
+2026-11-20 04:54:46,146 - INFO - 下载成功: https://github.com/XIU2/TrackersListCollection/raw/master/other.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:46,146 - INFO - 从 https://github.com/XIU2/TrackersListCollection/raw/master/other.txt 提取了 13 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:46,148 - INFO - 开始下载: https://cf.trackerslist.com/all.txt
+2026-11-20 04:54:46,299 - INFO - 下载成功: https://cf.trackerslist.com/all.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:46,299 - INFO - 从 https://cf.trackerslist.com/all.txt 提取了 129 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:46,300 - INFO - 开始下载: https://cf.trackerslist.com/best.txt
+2026-11-20 04:54:46,382 - INFO - 下载成功: https://cf.trackerslist.com/best.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:46,382 - INFO - 从 https://cf.trackerslist.com/best.txt 提取了 73 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:46,383 - INFO - 开始下载: https://cf.trackerslist.com/http.txt
+2026-11-20 04:54:46,468 - INFO - 下载成功: https://cf.trackerslist.com/http.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:46,469 - INFO - 从 https://cf.trackerslist.com/http.txt 提取了 51 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:46,470 - INFO - 开始下载: https://cf.trackerslist.com/nohttp.txt
+2026-11-20 04:54:46,610 - INFO - 下载成功: https://cf.trackerslist.com/nohttp.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:46,611 - INFO - 从 https://cf.trackerslist.com/nohttp.txt 提取了 77 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:46,612 - INFO - 开始下载: https://github.com/ngosang/trackerslist/raw/master/blacklist.txt
+2026-11-20 04:54:46,932 - INFO - 下载成功: https://github.com/ngosang/trackerslist/raw/master/blacklist.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:46,933 - INFO - 从 https://github.com/ngosang/trackerslist/raw/master/blacklist.txt 提取了 391 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:46,935 - INFO - 开始下载: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_best.txt
+2026-11-20 04:54:46,986 - INFO - 下载成功: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_best.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:46,986 - INFO - 从 https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_best.txt 提取了 20 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:46,987 - INFO - 开始下载: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all.txt
+2026-11-20 04:54:47,043 - INFO - 下载成功: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:47,043 - INFO - 从 https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all.txt 提取了 81 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:47,044 - INFO - 开始下载: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_udp.txt
+2026-11-20 04:54:47,158 - INFO - 下载成功: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_udp.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:47,158 - INFO - 从 https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_udp.txt 提取了 52 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:47,159 - INFO - 开始下载: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_http.txt
+2026-11-20 04:54:47,263 - INFO - 下载成功: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_http.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:47,263 - INFO - 从 https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_http.txt 提取了 19 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:47,264 - INFO - 开始下载: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_https.txt
+2026-11-20 04:54:47,367 - INFO - 下载成功: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_https.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:47,367 - INFO - 从 https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_https.txt 提取了 10 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:47,368 - INFO - 开始下载: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_ws.txt
+2026-11-20 04:54:47,481 - INFO - 下载成功: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_ws.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:47,481 - INFO - 从 https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_ws.txt 提取了 4 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:47,482 - INFO - 开始下载: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_best_ip.txt
+2026-11-20 04:54:47,576 - INFO - 下载成功: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_best_ip.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:47,576 - INFO - 从 https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_best_ip.txt 提取了 20 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:47,577 - INFO - 开始下载: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_ip.txt
+2026-11-20 04:54:47,706 - INFO - 下载成功: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_ip.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:47,707 - INFO - 从 https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_ip.txt 提取了 57 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:47,708 - INFO - 开始下载: https://newtrackon.com/api/all
+2026-11-20 04:54:48,336 - INFO - 下载成功: https://newtrackon.com/api/all (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:48,337 - WARNING - URL https://newtrackon.com/api/all 检测到 JSON 类型但解析失败，将尝试文本分割。
+2026-11-20 04:54:48,338 - INFO - 从 https://newtrackon.com/api/all 提取了 265 个唯一有效条目 (JSON尝试: True)
+2026-11-20 04:54:48,339 - INFO - 开始下载: https://raw.githubusercontent.com/Anshuman8/open-trackers-list/master/trackers.txt
+2026-11-20 04:54:48,409 - ERROR - 下载失败: https://raw.githubusercontent.com/Anshuman8/open-trackers-list/master/trackers.txt - 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Anshuman8/open-trackers-list/master/trackers.txt
+2026-11-20 04:54:48,409 - INFO - 从 https://raw.githubusercontent.com/Anshuman8/open-trackers-list/master/trackers.txt 提取了 0 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:48,410 - INFO - 开始下载: https://raw.githubusercontent.com/adysec/tracker/refs/heads/main/trackers_all.txt
+2026-11-20 04:54:48,601 - INFO - 下载成功: https://raw.githubusercontent.com/adysec/tracker/refs/heads/main/trackers_all.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:48,607 - INFO - 从 https://raw.githubusercontent.com/adysec/tracker/refs/heads/main/trackers_all.txt 提取了 3593 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:48,608 - INFO - 开始下载: https://raw.githubusercontent.com/adysec/tracker/refs/heads/main/trackers_best.txt
+2026-11-20 04:54:48,722 - INFO - 下载成功: https://raw.githubusercontent.com/adysec/tracker/refs/heads/main/trackers_best.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:48,723 - INFO - 从 https://raw.githubusercontent.com/adysec/tracker/refs/heads/main/trackers_best.txt 提取了 321 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:48,724 - INFO - 开始下载: https://raw.githubusercontent.com/hezhijie0327/Trackerslist/refs/heads/main/trackerslist_exclude.txt
+2026-11-20 04:54:48,818 - ERROR - 下载失败: https://raw.githubusercontent.com/hezhijie0327/Trackerslist/refs/heads/main/trackerslist_exclude.txt - 404 Client Error: Not Found for url: https://raw.githubusercontent.com/hezhijie0327/Trackerslist/refs/heads/main/trackerslist_exclude.txt
+2026-11-20 04:54:48,818 - INFO - 从 https://raw.githubusercontent.com/hezhijie0327/Trackerslist/refs/heads/main/trackerslist_exclude.txt 提取了 0 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:48,819 - INFO - 开始下载: https://raw.githubusercontent.com/hezhijie0327/Trackerslist/refs/heads/main/trackerslist_combine.txt
+2026-11-20 04:54:48,930 - ERROR - 下载失败: https://raw.githubusercontent.com/hezhijie0327/Trackerslist/refs/heads/main/trackerslist_combine.txt - 404 Client Error: Not Found for url: https://raw.githubusercontent.com/hezhijie0327/Trackerslist/refs/heads/main/trackerslist_combine.txt
+2026-11-20 04:54:48,930 - INFO - 从 https://raw.githubusercontent.com/hezhijie0327/Trackerslist/refs/heads/main/trackerslist_combine.txt 提取了 0 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:48,931 - INFO - 开始下载: https://raw.githubusercontent.com/hezhijie0327/Trackerslist/refs/heads/main/trackerslist_tracker.txt
+2026-11-20 04:54:49,022 - ERROR - 下载失败: https://raw.githubusercontent.com/hezhijie0327/Trackerslist/refs/heads/main/trackerslist_tracker.txt - 404 Client Error: Not Found for url: https://raw.githubusercontent.com/hezhijie0327/Trackerslist/refs/heads/main/trackerslist_tracker.txt
+2026-11-20 04:54:49,022 - INFO - 从 https://raw.githubusercontent.com/hezhijie0327/Trackerslist/refs/heads/main/trackerslist_tracker.txt 提取了 0 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:49,024 - INFO - 开始下载: https://trackerslist.com/all.txt
+2026-11-20 04:54:49,161 - INFO - 下载成功: https://trackerslist.com/all.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:49,161 - INFO - 从 https://trackerslist.com/all.txt 提取了 129 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:49,162 - INFO - 开始下载: https://raw.githubusercontent.com/DeSireFire/animeTrackerList/master/AT_all.txt
+2026-11-20 04:54:49,208 - INFO - 下载成功: https://raw.githubusercontent.com/DeSireFire/animeTrackerList/master/AT_all.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:49,210 - INFO - 从 https://raw.githubusercontent.com/DeSireFire/animeTrackerList/master/AT_all.txt 提取了 1091 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:49,211 - INFO - 开始下载: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_ip.txt
+2026-11-20 04:54:49,276 - INFO - 下载成功: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_ip.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:49,276 - INFO - 从 https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_ip.txt 提取了 57 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:49,277 - INFO - 开始下载: https://github.com/user-attachments/files/17001768/trackerlist.txt
+2026-11-20 04:54:49,783 - INFO - 下载成功: https://github.com/user-attachments/files/17001768/trackerlist.txt (状态码: 200, 类型: text/plain)
+2026-11-20 04:54:49,794 - INFO - 从 https://github.com/user-attachments/files/17001768/trackerlist.txt 提取了 1510 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:49,796 - INFO - 开始下载: https://github.com/user-attachments/files/17001767/merged_merged_merged_merged_trackers_all_http.txt
+2026-11-20 04:54:50,206 - INFO - 下载成功: https://github.com/user-attachments/files/17001767/merged_merged_merged_merged_trackers_all_http.txt (状态码: 200, 类型: text/plain)
+2026-11-20 04:54:50,211 - INFO - 从 https://github.com/user-attachments/files/17001767/merged_merged_merged_merged_trackers_all_http.txt 提取了 1011 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:50,212 - INFO - 开始下载: https://jsd.cdn.zzko.cn/gh/XIU2/TrackersListCollection/best.txt
+2026-11-20 04:54:51,280 - ERROR - 下载失败: https://jsd.cdn.zzko.cn/gh/XIU2/TrackersListCollection/best.txt - HTTPSConnectionPool(host='jsd.cdn.zzko.cn', port=443): Max retries exceeded with url: /gh/XIU2/TrackersListCollection/best.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1018)')))
+2026-11-20 04:54:51,281 - INFO - 从 https://jsd.cdn.zzko.cn/gh/XIU2/TrackersListCollection/best.txt 提取了 0 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:51,281 - INFO - 开始下载: https://jsd.cdn.zzko.cn/gh/XIU2/TrackersListCollection/all.txt
+2026-11-20 04:54:51,675 - ERROR - 下载失败: https://jsd.cdn.zzko.cn/gh/XIU2/TrackersListCollection/all.txt - HTTPSConnectionPool(host='jsd.cdn.zzko.cn', port=443): Max retries exceeded with url: /gh/XIU2/TrackersListCollection/all.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1018)')))
+2026-11-20 04:54:51,675 - INFO - 从 https://jsd.cdn.zzko.cn/gh/XIU2/TrackersListCollection/all.txt 提取了 0 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:51,675 - INFO - 开始下载: https://jsd.cdn.zzko.cn/gh/XIU2/TrackersListCollection/http.txt
+2026-11-20 04:54:51,991 - ERROR - 下载失败: https://jsd.cdn.zzko.cn/gh/XIU2/TrackersListCollection/http.txt - HTTPSConnectionPool(host='jsd.cdn.zzko.cn', port=443): Max retries exceeded with url: /gh/XIU2/TrackersListCollection/http.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1018)')))
+2026-11-20 04:54:51,991 - INFO - 从 https://jsd.cdn.zzko.cn/gh/XIU2/TrackersListCollection/http.txt 提取了 0 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:51,991 - INFO - 开始下载: https://trackers.run/s/wp_up_hp_hs_v4_v6.txt
+2026-11-20 04:54:53,173 - INFO - 下载成功: https://trackers.run/s/wp_up_hp_hs_v4_v6.txt (状态码: 200, 类型: text/plain; charset=utf-8)
+2026-11-20 04:54:53,174 - INFO - 从 https://trackers.run/s/wp_up_hp_hs_v4_v6.txt 提取了 47 个唯一有效条目 (JSON尝试: False)
+2026-11-20 04:54:53,176 - INFO - 总共收集到 11182 个原始条目，去重后 4264 个唯一原始条目
+2026-11-20 04:54:53,438 - WARNING - 清理后的主机名 'tracker2.postman.i2p' 不符合基本域名结构 (来自: http://tracker2.postman.i2p/announce.php)
+2026-11-20 04:54:53,439 - INFO - 检测到并移除隐式端口 '00' from hostname 'jsb.by00'. 使用: 'jsb.by' (来自: http://jsb.by00/announce)
+2026-11-20 04:54:53,440 - WARNING - 清理后的主机名 'opentracker.dg2.i2p' 不符合基本域名结构 (来自: udp://opentracker.dg2.i2p:6969/a)
+2026-11-20 04:54:53,441 - INFO - 检测到并移除隐式端口 '70' from hostname 'tr.cili001.com70'. 使用: 'tr.cili001.com' (来自: http://tr.cili001.com70/announce)
+2026-11-20 04:54:53,441 - WARNING - 清理后的主机名 'opentracker.skank.i2p' 不符合基本域名结构 (来自: udp://opentracker.skank.i2p:6969/a)
+2026-11-20 04:54:53,441 - WARNING - 清理后的主机名 'tracker.nyaa2p.i2p' 不符合基本域名结构 (来自: http://tracker.nyaa2p.i2p/announce)
+2026-11-20 04:54:53,459 - INFO - 检测到并移除隐式端口 '00' from hostname 'frp.v2fy.com00'. 使用: 'frp.v2fy.com' (来自: http://frp.v2fy.com00/announce)
+2026-11-20 04:54:53,460 - WARNING - 清理后的主机名 'opentracker.dg2.i2p' 不符合基本域名结构 (来自: http://opentracker.dg2.i2p:80/a)
+2026-11-20 04:54:53,461 - WARNING - 清理后的主机名 '6wbrmd4wodeewdykfw362gmlbeo26njc5zmtuxdvtomehpozzjja.b32.i2p' 不符合基本域名结构 (来自: http://6wbrmd4wodeewdykfw362gmlbeo26njc5zmtuxdvtomehpozzjja.b32.i2p/announce)
+2026-11-20 04:54:53,463 - INFO - 检测到并移除隐式端口 '80' from hostname 'bt.ali213.net80'. 使用: 'bt.ali213.net' (来自: http://bt.ali213.net80/announce)
+2026-11-20 04:54:53,464 - WARNING - 清理后的主机名 '4olv65sj4ifeak26wqiifr3q2vjv5d44x733ncqhtd7cmjwoinpa.b32.i2p' 不符合基本域名结构 (来自: http://4olv65sj4ifeak26wqiifr3q2vjv5d44x733ncqhtd7cmjwoinpa.b32.i2p/announce)
+2026-11-20 04:54:53,464 - WARNING - 清理后的主机名 'opentracker.fattydove.i2p' 不符合基本域名结构 (来自: http://opentracker.fattydove.i2p:80/a)
+2026-11-20 04:54:53,466 - WARNING - 清理后的主机名 'freetracker.i2p' 不符合基本域名结构 (来自: udp://freetracker.i2p:1337/announce)
+2026-11-20 04:54:53,467 - WARNING - 清理后的主机名 'opentracker.r4sas.i2p' 不符合基本域名结构 (来自: http://opentracker.r4sas.i2p:80/a)
+2026-11-20 04:54:53,467 - WARNING - 清理后的主机名 'tracker.insulaocculta.i2p' 不符合基本域名结构 (来自: http://tracker.insulaocculta.i2p:80/a)
+2026-11-20 04:54:53,468 - WARNING - 清理后的主机名 'btrackrqkjp6kgelov5a3uxisis77ofxqt5nvy5hvvtoybjpmq4q.b32.i2p' 不符合基本域名结构 (来自: http://btrackrqkjp6kgelov5a3uxisis77ofxqt5nvy5hvvtoybjpmq4q.b32.i2p/announce)
+2026-11-20 04:54:53,468 - WARNING - 清理后的主机名 'freetracker.i2p' 不符合基本域名结构 (来自: http://freetracker.i2p:7331/announce)
+2026-11-20 04:54:53,469 - INFO - 检测到并移除隐式端口 '80' from hostname 'share.camoe.cn80'. 使用: 'share.camoe.cn' (来自: http://share.camoe.cn80/announce)
+2026-11-20 04:54:53,472 - WARNING - 清理后的主机名 'tracker.insulaocculta.i2p' 不符合基本域名结构 (来自: udp://tracker.insulaocculta.i2p:6969/a)
+2026-11-20 04:54:53,473 - INFO - 检测到并移除隐式端口 '80' from hostname 'www.chouchou.club80'. 使用: 'www.chouchou.club' (来自: http://www.chouchou.club80/announce)
+2026-11-20 04:54:53,473 - INFO - 检测到并移除隐式端口 '00' from hostname 'tracker.merded.xyz00'. 使用: 'tracker.merded.xyz' (来自: http://tracker.merded.xyz00/announce)
+2026-11-20 04:54:53,474 - WARNING - 清理后的主机名 'trackergjmjgh6jfqjf5db6wagbgmfh3gp2msej7z4tpdjo5cuya.b32.i2p' 不符合基本域名结构 (来自: http://trackergjmjgh6jfqjf5db6wagbgmfh3gp2msej7z4tpdjo5cuya.b32.i2p/announce)
+2026-11-20 04:54:53,474 - INFO - 检测到并移除隐式端口 '80' from hostname 'torrentsmd.com80'. 使用: 'torrentsmd.com' (来自: http://torrentsmd.com80/announce)
+2026-11-20 04:54:53,477 - INFO - 检测到并移除隐式端口 '00' from hostname 'tracker.ali213.net00'. 使用: 'tracker.ali213.net' (来自: http://tracker.ali213.net00/announce)
+2026-11-20 04:54:53,477 - WARNING - 清理后的主机名 'kyu.i2p' 不符合基本域名结构 (来自: http://kyu.i2p:80/a)
+2026-11-20 04:54:53,481 - INFO - 检测到并移除隐式端口 '80' from hostname 'bt2.54new.com80'. 使用: 'bt2.54new.com' (来自: http://bt2.54new.com80/announce)
+2026-11-20 04:54:53,482 - INFO - 检测到并移除隐式端口 '80' from hostname 'tracker.renfei.net80'. 使用: 'tracker.renfei.net' (来自: http://tracker.renfei.net80/announce)
+2026-11-20 04:54:53,484 - INFO - 检测到并移除隐式端口 '80' from hostname 'montreal.nyap2p.com80'. 使用: 'montreal.nyap2p.com' (来自: http://montreal.nyap2p.com80/announce)
+2026-11-20 04:54:53,487 - WARNING - 清理后的主机名 'yet-another-public-tracker.i2p' 不符合基本域名结构 (来自: http://yet-another-public-tracker.i2p/announce)
+2026-11-20 04:54:53,489 - WARNING - 清理后的主机名 'trackergjmjgh6jfqjf5db6wagbgmfh3gp2msej7z4tpdjo5cuya.b32.i2p' 不符合基本域名结构 (来自: http://trackergjmjgh6jfqjf5db6wagbgmfh3gp2msej7z4tpdjo5cuya.b32.i2p:80/announce)
+2026-11-20 04:54:53,490 - INFO - 检测到并移除隐式端口 '80' from hostname 'www.loushao.net80'. 使用: 'www.loushao.net' (来自: http://www.loushao.net80/announce)
+2026-11-20 04:54:53,493 - WARNING - 检测到嵌套协议，尝试提取内部 URL: 'udp://http://www.peckservers.com:9000/announce'
+2026-11-20 04:54:53,495 - INFO - 检测到并移除隐式端口 '80' from hostname 'tracker.ali213.net80'. 使用: 'tracker.ali213.net' (来自: http://tracker.ali213.net80/announce)
+2026-11-20 04:54:53,499 - INFO - 检测到并移除隐式端口 '00' from hostname 'bt.ali213.net00'. 使用: 'bt.ali213.net' (来自: http://bt.ali213.net00/announce)
+2026-11-20 04:54:53,500 - INFO - 检测到并移除隐式端口 '80' from hostname 'tracker3.ctix.cn80'. 使用: 'tracker3.ctix.cn' (来自: http://tracker3.ctix.cn80/announce)
+2026-11-20 04:54:53,503 - INFO - 检测到并移除隐式端口 '00' from hostname 'laxclax.ddns.net00'. 使用: 'laxclax.ddns.net' (来自: http://laxclax.ddns.net00/announce)
+2026-11-20 04:54:53,503 - WARNING - 清理后的主机名 'nyaaplus.i2p' 不符合基本域名结构 (来自: http://nyaaplus.i2p/announce)
+2026-11-20 04:54:53,504 - INFO - 检测到并移除隐式端口 '80' from hostname 'tracker1.itzmx.com80'. 使用: 'tracker1.itzmx.com' (来自: http://tracker1.itzmx.com80/announce)
+2026-11-20 04:54:53,506 - WARNING - 清理后的主机名 'btrackrqkjp6kgelov5a3uxisis77ofxqt5nvy5hvvtoybjpmq4q.b32.i2p' 不符合基本域名结构 (来自: http://btrackrqkjp6kgelov5a3uxisis77ofxqt5nvy5hvvtoybjpmq4q.b32.i2p:80/announce)
+2026-11-20 04:54:53,506 - INFO - 检测到并移除隐式端口 '00' from hostname 'tracker.dmhy.org00'. 使用: 'tracker.dmhy.org' (来自: http://tracker.dmhy.org00/announce)
+2026-11-20 04:54:53,509 - INFO - 检测到并移除隐式端口 '80' from hostname 'tracker.minglong.org80'. 使用: 'tracker.minglong.org' (来自: http://tracker.minglong.org80/announce)
+2026-11-20 04:54:53,509 - WARNING - 清理后的主机名 'opentracker.skank.i2p' 不符合基本域名结构 (来自: http://opentracker.skank.i2p:80/a)
+2026-11-20 04:54:53,510 - WARNING - 清理后的主机名 'yet-another-public-tracker.i2p' 不符合基本域名结构 (来自: http://yet-another-public-tracker.i2p:80/announce)
+2026-11-20 04:54:53,511 - INFO - 处理完成 4264 个唯一原始条目
+2026-11-20 04:54:53,511 - INFO - 本次运行提取到 1386 个唯一域名和 1104 个唯一 IP 地址
+2026-11-20 04:54:53,511 - INFO - 发现 4 个新域名
+2026-11-20 04:54:53,511 - INFO - 发现 8 个新 IP 地址
+2026-11-20 04:54:53,511 - INFO - 向 bt-site.txt 增量添加了 4 个条目
+2026-11-20 04:54:53,511 - INFO - 向 bt-ip.txt 增量添加了 8 个条目
+2026-11-20 04:54:53,512 - INFO - 成功覆盖写入 bt-site.json (包含 1386 条目)
+2026-11-20 04:54:53,513 - INFO - 成功覆盖写入 bt-ip.json (包含 1112 条目)
+2026-11-20 04:54:53,513 - INFO - --- 运行总结 ---
+2026-11-20 04:54:53,513 - INFO - --- 运行总结 (2026-11-20 04:54:53) ---
+2026-11-20 04:54:53,514 - INFO - 总耗时: 0:00:31
+2026-11-20 04:54:53,514 - INFO - 处理的 URL 数量: 42
+2026-11-20 04:54:53,514 - INFO - 收集的原始条目数: 11182 (4264 unique)
+2026-11-20 04:54:53,514 - INFO - 提取的唯一域名数 (本次): 4 (总计: 1386)
+2026-11-20 04:54:53,514 - INFO -   新增域名: [tracker.ygg.okade.pro, t2.itrus.su, stairs.lat, t1.itrus.su]
+2026-11-20 04:54:53,514 - INFO - 提取的唯一 IP 地址数 (本次): 8 (总计: 1112)
+2026-11-20 04:54:53,514 - INFO -   新增 IP: [190.22.55.78, 200:6e88:638e:ac18:243a:8392:a889:7c14, 194.169.160.46, 46.188.15.49, 177.172.66.244, ...]
+2026-11-20 04:54:53,514 - INFO - -------------------------------------
+2026-11-20 04:54:53,515 - INFO - 脚本运行成功结束
