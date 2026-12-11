@@ -1386,3 +1386,6 @@ t2.itrus.su
 tracker.ygg.okade.pro
 lattice.peerrelay.workers.dev
 tracker.bunk.im
+static.nyap2p.com
+tracker.fastpeer.top
+tycho.sytes.net
