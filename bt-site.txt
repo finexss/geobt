@@ -1389,3 +1389,5 @@ tracker.bunk.im
 static.nyap2p.com
 tracker.fastpeer.top
 tycho.sytes.net
+t1.torrentstream.org
+tracker.openface.co
